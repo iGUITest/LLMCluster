@@ -1,0 +1,180 @@
+app3
+Songs and albums fail to display correctly, showing blank or "No media found" messages until sorted.
+Lyrics not displaying or displaying incorrectly for various songs.
+Sorting options for artists and albums are non-functional.
+"Support development" option fails to load content.
+Repeatedly adding the same song causes the playlist to grow indefinitely.
+Recently played playlist appears empty despite showing recent songs.
+
+app4
+Network connection error when approving a record despite a stable connection.
+"Upload Record" text is editable.
+Saving screenshots to the phone fails.
+Login fails with a network error message despite being connected.
+Clicking "My Files" does not display the corresponding page.
+Unable to upload new document in "My Initiated" section of To-Do list.
+Files processed do not appear under "My Processed Files" after clicking.
+The "My Uploads" button is unresponsive.
+
+app5
+Registration and password recovery features are non-functional.
+"All controls on the 'Me' page are unresponsive."
+Content under "Rankings" and "Hot Items" sections is the same, and the search function in "Hot Items" is not working.
+
+app6
+Search function returns irrelevant results and lacks error messages for unsuccessful searches.
+No content is displayed when clicking on the popular boys' section of the novel rankings.
+Topic follow requires page refresh to display updates.
+The feature to sort comics by popularity is not working correctly.
+
+app8
+Clicking the "WeChat Moments" button does not share the news article.
+Unable to follow or engage with the content.
+Unable to follow the news author or public account.
+Sharing to WeChat or Moments causes page refresh without sharing.
+
+app9
+Multiple issues with the "积分抽奖" feature.
+Personal information validation is insufficient, allowing incorrect or overly long data to be saved.
+Tasks in the "Task Plaza" cannot be started or completed, and task status does not update correctly.
+Multiple actions within the "兴趣部落" section result in "无法打开网页" errors.
+Inconsistent and failing like/unlike functionality.
+Users are unable to submit feedback and encounter various UI inconsistencies and missing elements.
+Issues with sharing and inviting friends via social media platforms.
+
+app10
+Error messages display as garbled text when attempting to log in with incomplete or incorrect credentials.
+Product specifications not displaying or incomplete.
+Sharing feature results in a "signature error" and fails to work across various sections of the app.
+App crashes when clicking on the "Phone Customer Service" button.
+Intermittent loading issues on "Shopping" page tabs despite a stable network connection.
+
+app11
+No indication or message is shown when a selected category has no items, resulting in a blank screen.
+Registration and save fail on first attempt due to validation issue, requiring a restart to function properly.
+Unable to save user profile changes intermittently.
+
+app12
+Clicking on "Assets" triggers a "divide by zero" error and fails to open the assets page.
+App crashes or displays errors when entering long or specific input in various modules.
+
+app13
+App crashes when attempting to update or access customer support features.
+Homepage content jumps to the featured products section when scrolling up.
+Images fail to load correctly on various sections of the app.
+Unable to remove a like, only shows a message that it has already been liked.
+Profile picture and phone number overlap; no input validation for age; new name not displayed clearly under default avatar.
+Welcome page lacks a button or prompt to enter the app.
+Mismatch between displayed and actual comment count.
+Incomplete functionality on the "My" page, missing data clearing and cache clearing options.
+Lack of original phone number and password verification when updating phone number.
+
+app14
+Comments section does not display properly and lacks user feedback for actions.
+App crashes when interacting with specific articles in the "My Collection" section.
+Multiple UI elements and images fail to load or respond, causing app crashes and interface overlap issues.
+Font size setting does not change text size and causes app crashes.
+Clicking the "Sina Weibo" login button does not respond or allow login.
+The "View Zhihu Discussion" button appears gray, and blank page or infinite scrolling issue occurs after clicking it.
+Switching between day and night modes causes the app to crash.
+Editor profile page fails to load images and styles.
+
+app15
+UI overlap issue and app crash during destination selection and sharing.
+The "Recommendation Method 2" feature has multiple issues with input validation and submission failures.
+Search results are irrelevant to the input query.
+"Confirm button unresponsive after selecting filters."
+Clicking "View More" causes the app to crash or stop running.
+"Slow loading and incomplete content on '帮你选' page."
+Price filter on Lenovo subpage not working correctly.
+Dropdown menus contain excessive white space and should adjust length based on the number of items.
+Search results fail to load and reload button is unresponsive despite a stable network connection.
+Inconsistent coupon redemption with no clear error message.
+New users can create and share referral links despite not meeting the eligibility criteria, causing confusion.
+Sharing to WeChat Moments and QQ fails.
+Custom price range validation missing in search filter.
+Messages fail to send and input box becomes unresponsive in the online customer service chat.
+No response or insufficient error message when sharing or inviting friends under specific conditions.
+
+app16
+Pages and content fail to load or display errors across various sections of the app.
+Submit button remains grey instead of turning black after selecting report options.
+Search results do not update across all sections after a new search.
+Playback count and recent plays not updating correctly.
+Music search functionality not returning results.
+Special characters in the "Occupation" field are saved without validation.
+Subscription payment page fails to load or process payment.
+Profile avatar changes are not displayed correctly.
+
+app17
+Unable to share English course to WeChat friends or Moments, showing share failure.
+Popularity sorting on the English course page is not functioning correctly.
+
+app18
+Video monitoring page has multiple UI and functionality issues, including slow loading, misaligned elements, and unresponsive buttons.
+The page loading time is long, and the functionality requires handling on a PC.
+Images fail to display or upload correctly in various sections.
+The "random photo" page loads slowly and has inaccurate positioning.
+Issues with file navigation, button functionality, and performance in the workspace.
+"Workbench page fails to load properly, causing white screens, slow response, layout issues, and missing content."
+Real-time monitoring feature results in black screen and slow loading.
+File preview feature fails to display documents correctly and has issues with QR code scanning.
+QR code scanner distorts the image and has poor user experience due to layout and visual issues.
+Buttons for "Received Shares" and "My Favorites" are unresponsive or slow to respond.
+Category tabs in "Safety Quality Photography" do not filter items correctly.
+Screenshot album displays black thumbnails and incomplete lists.
+
+app19
+Duplicate and inconsistent ad sizes in the food section.
+Long loading times and unresponsiveness in the "Discover" section.
+WeChat login fails and causes app to crash or return to the login screen.
+
+app20
+Username displays as "null" in the leaderboard.
+Clicking on "Get Details" shows a blank page instead of a proper message if no points have been earned.
+Multiple issues with ticket search and trip addition functionalities, including incorrect date selection, sorting glitches, and slow response times.
+Train schedule and delay information fails to load or displays incomplete data.
+Incomplete text for some product information on the recommendation interface.
+
+app2
+Issues with the "Scheduled Tasks" and "Scheduled Backup" features not displaying correctly or missing UI elements.
+Issues with deleting and renaming account books, including inability to delete the current book and allowing empty or duplicate names.
+Help page fails to load and remains stuck on the loading screen.
+Favorited subjects do not immediately update in the "Favorites" list and require a page refresh to display.
+Saving changes in various sections causes the app to crash or become unresponsive.
+Unable to select or deselect options in the "Show Legend" feature.
+Clicking "Recommend on Play Store" causes the app to crash.
+Clicking "General" causes layout issues on the right side of the interface.
+Multiple issues with report and chart displays, including missing data, incorrect data representation, and app crashes.
+
+app1
+Titles and images not displaying correctly or fully in various sections.
+The content of the video teaching materials for the Xiangtan English Seminar is missing or not displaying.
+App experiences significant loading delays and content display issues across multiple features.
+Search functionality in the bookstore is not working.
+Clear Cache button does not reset cache value to 0.
+Login and error messages are missing or unclear, causing confusion and poor user experience.
+No return button after video playback completion, only a replay option.
+Alarm fails to ring and notify as scheduled.
+Translation feature is unreliable and lacks essential functionalities.
+Parental access password can be easily set or reset by students, compromising its intended purpose.
+Issues with the points redemption system in the e-book section, including incorrect ownership status and inability to view product details.
+Multiple functionalities in the textbook reading feature are not working as intended, including speed adjustment, button responsiveness, and accurate text reading.
+Redo button unresponsive after completing exercises.
+Simultaneous multiple file downloads cause app crashes and incorrect download progress display.
+Speech evaluation provides scores even when sentences are not read or are read incorrectly, and sometimes displays error codes and garbled text.
+UI inconsistencies and functional issues in the listening and dictation modules.
+Issues with class creation, joining, and management, including input restrictions, UI/UX problems, and display errors.
+Comments are not filtered for SQL injections or inappropriate content, and are not sorted by time.
+Multiple issues with the leaderboard and voting functionalities, including vote count reset, unlimited voting, incorrect user ranking, and search/display errors.
+Multiple issues with assignment creation and submission, including UI misalignment, lack of modification options, and logical errors in date settings.
+
+app7
+Issues with saving profile changes and commenting functionality, including incorrect error messages and typos.
+Typo in "从相测中选择" should be "从相册中选择".
+"User Agreement" misspelled as "用户斜逸" in the settings menu.
+App crashes when clicking "Edit Personal Profile".
+Sharing to QQ Space opens the friend selection page instead.
+Cache clearing in settings fails with an error message.
+Incorrect error messages and lack of feedback when entering an invalid phone number or requesting a verification code.
+Followed page incorrectly displays user's own posts or shows no information.

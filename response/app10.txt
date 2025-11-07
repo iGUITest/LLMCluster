@@ -1,0 +1,79 @@
+system:
+You are a Professional Mobile App Developer and Reviewer of Mobile App Crowdsourced Test Reports
+
+Your task is to cluster crowdsourced test reports about one mobile app by identifying those that point to the same bug.
+
+The rules for clustering are as follows:
+- Reports with similar triggering operations or app behavior point to the same bug.
+- Reports with different problems with the same functionality point to different bugs.
+- One report should be included in **only one** cluster.
+
+You will continuously receive new reports. You can choose to put them in (1) clusters you've set up, (2) new clusters.
+
+Your response should include necessary analysis, but **do not** repeat the content of the reports.
+Your response should always **end with** the current clusters situations in the following format:
+```
+CURRENT CLUSTERS:
+Cluster 1 {1, 2, 4, ...}
+Cluster 2 {3, 5, ...}
+...(numbers in {} are represent corresponding reports)
+```
+
+user:
+1: 点击壹钱包 进入后点击下方一账通登录 未填写账号密码或者只填写其中一个 点击登录 一账通登录时未填写账号密码或者只填写账号或者密码点击登录出现乱码
+2: 使用一账通登录 添加正确身份证信息 点击登录 提示窗口的信息为乱码，添加不正确信息，提示窗口的信息为乱码。
+3: 点击一账通登录 用户名，密码，验证码其中任意一项不输入 点击登录 未能弹出弹窗，提示用户名或密码错误，验证码错误，用户名或密码不能为空，验证码不能为空等提示
+4: 查看规格参数 商品的规格参数不显示
+5: 进入购物车 查看规格参数 常出现规格参数没有填写
+6: 点击规格参数 产品介绍不完整
+7: 进入积分特权商城页面 点击分享按钮 点击分享到“微信” 无法点击，无法进行分享。
+8: 1、进入积分特权的商品详情页面 2、点击右上角更多按钮 3、底部弹出分享按钮 4、点击朋友圈 提示“签名错误，请打包签名再试”的错误提示，无法进行分享。
+9: 进入理财界面 点击分享 出现签名错误，请打开签名包再试，无法分享。
+10: 首页打开一个链接 点击分享 显示签名错误无法分享
+11: 1.点击壹钱包 2.随意点击一个商品 3.点击进入商品右上方点击分享 4.点击微信好友分享 出现：“”签名错误，请打开签名包再试“”
+12: 点击分享朋友圈 功能不存在
+13: 进入网易严选界面 选择商品进行分享 点击分享到朋友圈 系统无法反应，无法进行分享。其他界面的分享也无法实现 例如：平安金分享到QQ空间提示签名错误，请打开签名包再试
+14: 选择积分特权 点击分享 不能分享
+15: 点击壹钱包 随意点击一个商品 点击电话客服 app软件停止运行
+16: 点击电话客服 APP崩溃
+17: 1、进入积分特权的商品详情页面 2、点击左下角的“客服”按钮 3、弹出客服的类型 4、选择“电话客服” 程序出错，不正常退出
+18: 进入购买商品页面 点击电话客服 壹钱包直接停止运行
+19: 点击客服 程序停止运行
+20: 点击电话客服服务 软件停止运行
+21: 1、进入积分特权的商品详情页面 2、点击左下角的“客服”按钮 3、选择“在线客服1” 提示“拉起失败”，无法打开客服页面。
+22: 选择购买商品 点击商城客服 出现错误页面
+23: 选择查看商品 点击分享 会出现签名错误。
+24: 联系商城客服 客服不在线，显示客服都在忙，几乎所有商品都联系不到客服
+25: 1、打开“购物”页面 2、点击“电子卡券” 3、在网络通畅的情况下有一定概率加载不出电子卡券tab里面的内容
+26: 1、打开“购物”页面 2、点击“合作商户”  3、在网络通畅的情况下有一定概率加载不出合作商户tab里面的内容
+
+assistant:
+Based on the analysis of the reports, here are the clusters:
+
+1. **Login Issues with Yitongtong (一账通)**
+   - Reports 1, 2, and 3 all describe issues related to logging in using Yitongtong, with problems such as missing credentials and incorrect information leading to errors or garbled text.
+
+2. **Product Specification Display Issues**
+   - Reports 4, 5, and 6 describe issues related to the display of product specifications, such as missing or incomplete information.
+
+3. **Sharing Functionality Issues**
+   - Reports 7, 8, 9, 10, 11, 12, 13, 14, and 23 describe issues related to the sharing functionality, including errors like "signature error" and the inability to share to various platforms.
+
+4. **App Crashes on Contacting Customer Service**
+   - Reports 15, 16, 17, 18, 19, and 20 describe the app crashing or stopping when attempting to contact customer service via phone.
+
+5. **Customer Service Access Issues**
+   - Reports 21, 22, and 24 describe issues related to accessing customer service, such as errors when trying to open the customer service page or the unavailability of customer service representatives.
+
+6. **Loading Issues in Shopping Page**
+   - Reports 25 and 26 describe issues with loading content in the shopping page, specifically the electronic coupons and partner merchants tabs.
+
+CURRENT CLUSTERS:
+Cluster 1 {1, 2, 3}
+Cluster 2 {4, 5, 6}
+Cluster 3 {7, 8, 9, 10, 11, 12, 13, 14, 23}
+Cluster 4 {15, 16, 17, 18, 19, 20}
+Cluster 5 {21, 22, 24}
+Cluster 6 {25, 26}
+
+Token Usage: 927 + 401 = 1328
